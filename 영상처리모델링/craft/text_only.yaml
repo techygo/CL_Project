@@ -1,0 +1,8 @@
+path: .
+train: "C:\\Users\\user\\Generative-AI-Proj\\\uC601\uC0C1\uCC98\uB9AC\uBAA8\uB378\uB9C1\
+  \\craft\\images\\train"
+val: "C:\\Users\\user\\Generative-AI-Proj\\\uC601\uC0C1\uCC98\uB9AC\uBAA8\uB378\uB9C1\
+  \\craft\\images\\val"
+nc: 1
+names:
+  0: text

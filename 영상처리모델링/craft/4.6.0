@@ -1,0 +1,2 @@
+Requirement already satisfied: opencv-python in c:\users\user\anaconda3\envs\yolo_env\lib\site-packages (4.5.4.60)
+Requirement already satisfied: numpy>=1.21.2 in c:\users\user\anaconda3\envs\yolo_env\lib\site-packages (from opencv-python) (2.2.6)
